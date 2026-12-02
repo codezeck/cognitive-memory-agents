@@ -1,6 +1,6 @@
 ﻿# Cognitive Memory Agents
 
-**Curso:** EAD_PROINT_100.DD-ADS-PI-10-74.2026.74  
+**Curso:** EAD_PROINT_100.DD-ADS-PI-10-74.2026.74 (Ezequiel) - EAD_PROINT_100.DD-GTI-PI-10-74.2026.74 (Vinicius e Paloma)
 **Disciplina:** Projeto Integrador
 **Instituição:** Faculdade UniAnchieta
 
